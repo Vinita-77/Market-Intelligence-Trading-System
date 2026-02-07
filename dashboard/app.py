@@ -1,5 +1,7 @@
 import streamlit as st
-
+import sys
+import os
+sys.path.append(os.getcwd())
 from data.market_data import get_market_data
 from indicators.technicals import add_indicators
 from strategy.decision_engine import generate_decision
